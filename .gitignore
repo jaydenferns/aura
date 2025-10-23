@@ -1,0 +1,23 @@
+# Python / Backend files at the root level
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node / Frontend files nested inside `aura-frontend`
+aura-frontend/node_modules/
+aura-frontend/.next/
+aura-frontend/out/
+aura-frontend/build/
+aura-frontend/.env*
+aura-frontend/.env.local
+aura-frontend/npm-debug.log*
+aura-frontend/yarn-debug.log*
+aura-frontend/yarn-error.log*
+aura-frontend/.pnpm-debug.log*
+aura-frontend/*.tsbuildinfo
+aura-frontend/.vercel
+
+# OS files
+.DS_Store
+Thumbs.db
